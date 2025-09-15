@@ -1,0 +1,223 @@
+
+:root {
+    --bg-color: #5d0202;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --button-color: #ff9800;
+    --border-color: #e0e0e0;
+    --secondary-text-color: #888888;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 2rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.header {
+    width: 40rem;
+    display: flex;
+    align-items: center;
+    color: var(--card-bg);
+    margin-bottom: 1.5rem;
+    padding: 0 0.5rem;
+}
+
+.back-arrow {
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+
+.title {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.payment-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.payment-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.section-label {
+    font-size: 0.875rem;
+    color: var(--secondary-text-color);
+}
+
+.upi-section {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.upi-section img{
+    height: 2rem;
+}
+
+.upi-section input {
+    border: none;
+    outline: none;
+    flex-grow: 1;
+    font-size: 1rem;
+    padding-right: 2rem;
+}
+
+.section-details {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+details.collapsible {
+    padding: 0;
+}
+
+summary {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+    position: relative;
+}
+
+summary::marker {
+    display: none;
+}
+
+summary .arrow {
+    margin-right: 1rem;
+    font-size: 1rem;
+    transition: transform 0.2s ease-in-out;
+    color: var(--secondary-text-color);
+}
+
+
+.content {
+    padding: 0.5rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.no-cards {
+    color: var(--secondary-text-color);
+}
+
+.card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card-item-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.card-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex-grow: 1;
+}
+
+.card-item img {
+    width: 30px;
+    height: auto;
+}
+
+.card-item span.card-number {
+    font-weight: 500;
+}
+        
+/* Custom radio button styles */
+.custom-radio {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--secondary-text-color);
+    border-radius: 50%;
+    cursor: pointer;
+}
+        
+.custom-radio::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 10px;
+    height: 10px;
+    background-color: transparent;
+    border-radius: 50%;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.custom-radio.active::after {
+    background-color: var(--text-color);
+}
+
+.add-card-btn {
+    background: none;
+    border: none;
+    color: #1a73e8;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: left;
+    padding: 0;
+    margin-top: 1rem;
+}
+
+.option-box {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid var(--border-color);
+    margin: 0.5rem 0;
+}
+        
+.continue-button {
+    width: 100%;
+    background-color: var(--button-color);
+    color: var(--card-bg);
+    border: none;
+    border-radius: 30px;
+    padding: 0.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255, 152, 0, 0.3);
+    transition: background-color 0.2s ease-in-out;
+}
+
+.continue-button:hover {
+    background-color: #e68a00;
+}

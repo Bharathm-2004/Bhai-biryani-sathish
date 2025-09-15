@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+        
+body {
+    background-color: #f9f5ed;
+    color: #333;
+    background-color: #8B0000;
+    height: auto;
+    width: 100vw;
+    overflow-x: hidden;
+    }
+.menu-main{
+    background-color: #8B0000;
+    height: auto;
+    width: 100vw;
+    color: white;
+    padding: 2rem;
+}
+
+/* banner */
+.overall{
+    color: white;
+    margin: 0 3rem;
+}
+.bnr{
+    margin: 1rem 0;
+}
+.bnr img{
+    margin: 0;
+    width: 100%;
+}
+.overall h1{
+    margin: 2rem 0;
+    font-weight: bolder;
+}
+.cat-box{
+    padding: 2rem;
+    height: 18rem;
+    width: 282px;
+    border-radius: 20px;
+    background-color: #a10e0f;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.cat-box img{
+    height: 140px;
+    width: 140px;
+    border-radius: 50%;
+    margin-bottom: 2rem;
+}
+.cat-box p{
+    /* margin: 2rem 0; */
+    text-align: center;
+    font-weight: bolder;
+}
+.card{
+    background-color: #a10e0f;
+    height: 35rem;
+    width: 21rem;
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+}
+.c1{
+    height: 30rem;
+}
+#vb{
+    /* height: fit-content; */
+    width: 100%;
+}
+.card-body{
+    padding: 0.5rem;
+    text-align: center;
+}
+.card-body img{
+     border-top-left-radius: 10px;
+     border-top-right-radius: 10px;
+    height: 14rem;
+    width: 100%;
+}
+.p-des0{
+    font-size: 1.2rem;
+    font-weight: bolder;
+    margin-top: 0.5rem;
+}
+.p-des{
+    margin: auto;
+    width: 80%;
+}
+.p-des1,.c-b1,.off{
+    margin-left: 6%;
+    text-align: left;
+    font-size: 13px;
+}
+.c-b1{
+    opacity: 0.6;
+}
+.off{
+    color: #ffa60b;
+}
+.p-des{
+    margin-top: 1rem;
+}
+.c-b{
+    opacity: 0.6;
+}
+.ca-bt{
+    margin-top: -1rem;
+}
+.ca-bt button{
+    border: none;
+    border-radius: 10px;
+    color: white;
+}
+
+/* add to cart css */
+
+.addcarts{
+    height:100vh;
+    width: 100vw;
+    /* position: absolute; */
+    /* top:0;left: 0;right: 0; */
+    background-color:rgba(255, 255, 255, 0.178);
+    position: fixed;
+    top: 0;
+}
+
+
+.addcard{
+    background-color: #a10e0f;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    color: white;
+}
+
+.addcard1{
+    border-right: 1px solid white;
+}
+
+.addimg{
+    width: 400px;
+    height: 250px;
+    border-top-left-radius: 50px;
+}
+.addhead{
+    font-size:1.7rem ;
+}
+.prepare{
+    text-align: center;
+    opacity: 0.5;
+}
+.prepare p:nth-child(even){
+    border-left: 0.2px solid white;
+    border-right: 0.2px solid white;
+}
+ 
+.addcard2{
+    height: 450px;
+    overflow-y: scroll;
+}
+
+.order1{
+    font-size: 1rem;
+}
+.serve1{
+    opacity: 0.6;
+}
+.addrate{
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    gap: 1em;
+}
+.check{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    border:0.4px solid #ffa60b;
+}
+
+.freeacco{
+    /* background-color: #a10e0f; */
+    border:0.5px solid white;
+    padding:1rem 1rem;
+    border-radius: 10px;
+}
+.raitaimg{
+    height: 50px;
+    width: 50px;
+}
+.freetext{
+    font-size: 1rem;
+}
+
+.freeimg{
+    display: flex;
+    justify-content: space-between;
+}
+
+.addinput{
+    border: none;
+    width: 20%;
+    text-align: center;
+    padding: 5px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: black;
+}
+
+.addorder{
+    border: none;
+    background-color:orangered;
+    padding: 8px 50px;
+    border-radius: 8px;
+}
+

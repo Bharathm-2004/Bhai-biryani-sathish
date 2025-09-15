@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: #8B0000;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.cont{
+    margin: 0 auto;
+    background-color: white;
+    width: 37rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 2rem;
+}
+#sbk{
+    cursor: pointer;
+}
+.sy{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 3rem;
+    text-align: left;
+}
+.sy span{
+    margin-right: 2rem;
+    background-color: white;
+    border: none;
+    font-weight: bolder;
+    font-size: 1.8rem;
+}
+.num{
+    text-align: center;
+}
+.otpn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.otpn div{
+    height: 2rem;
+    width: 2rem;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.otpn div input{
+    width:100%;
+    height: 100%;
+    border: none;
+}
+.btns{
+    text-align: center;
+}
+.btns p{
+    font-size: 12px;
+}
+.btns p a{
+    text-decoration: none;
+}
+.btns button{
+    width: 80%;
+    border: none;
+    padding: 0.5rem;
+    background-color: #ffa60b;
+    color: white;
+}

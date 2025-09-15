@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+        
+body {
+    color: #333;
+    background-color: #8B0000;
+    height: auto;
+    width: 100vw;
+    }
+
+/* container */
+.dcont{
+    margin: 0 auto;
+    background-color: white;
+    width: 35rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 1rem;
+}
+.dcont div{
+    margin-left: 1rem;
+}
+.dcont label{
+    color: black;
+    margin-bottom: 0.3rem;
+}
+.dcont div input{
+    padding: 0.4rem;
+    width: 100%;
+}
+.dcont div p{
+    margin-top: 0.4rem;
+    font-size: 12px;
+}
+.dcont div a{
+    color: black;
+}
+.dcont div button{
+    border: none;
+    background-color: #ffa60b;
+    color: white;
+    padding: 0.4rem;
+    width: 100%;
+}

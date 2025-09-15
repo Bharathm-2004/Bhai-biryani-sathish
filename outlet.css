@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+        
+body {
+    background-color: #f9f5ed;
+    color: #333;
+    background-color: #8B0000;
+    height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+    }
+.bat-main1{
+    background-color: #8B0000;
+    height: auto;
+    width: 100vw;
+    padding:0 2.5rem ;
+}
+
+/* main */
+.user-bx{
+    padding: 1rem 2rem;
+    border-radius: 15px;
+    height: 7rem;
+    width: 100%;
+    background-color: #ffa60b;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 2rem;
+}
+.user-nm h2{
+    color: white;
+    font-weight: bolder;
+}
+.user-nm a{
+    color: white;
+    font-weight: bolder;
+}
+.log-bx{
+    height: 3rem;
+    width: 3rem;
+    background-color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 4;
+}
+.srch{
+    margin: 2rem 0;
+    color: white;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 1rem;
+}
+.srch-box button{
+    padding: 2px 10px;
+    border: none;
+    border-radius: 15px;
+}
+.srch input{
+    padding: 0.5rem;
+    width: 12rem;
+    border: none;
+    border-radius: 10px;
+}
+/* box section */
+.boxes-out{
+    margin: 2rem 0;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+    height: auto;
+    width: 100%;
+}
+.box{
+    background-color: #a10e0f;
+    padding: 1rem;
+    width: 38rem;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.b-logo{
+    height: 4.4rem;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+    }     
+.b-logo img{
+    height: 100%;
+    width: fit-content;
+}   
+.logo-text {
+    height: 100%;
+    color:white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    font-family: 'Georgia', serif;
+    }
+.rs-txt{
+    font-weight: bolder;
+}
+.rs-btn button{
+    font-weight: bolder;
+    border: none;
+    margin: 0 0.5rem;
+    border-radius: 15px;
+    padding: 0.3rem 0.5rem;
+    background-color: #ffa60b;
+    color: white;
+}

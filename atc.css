@@ -1,0 +1,399 @@
+/* Add to cart modal styles */
+.addcarts {
+    height: 100vh;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.addcard {
+    background-color: #a10e0f;
+    display: flex;
+    color: white;
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.addcard1 {
+    flex: 0 0 45%;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    text-align: left;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.addimg {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.modal-product-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+.addhead {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: white;
+}
+
+.crd1nm{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+.product-price {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: white;
+    margin-left: auto;
+}
+
+.prepare {
+    text-align: left;
+    opacity: 0.8;
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.prepare p {
+    padding: 0 10px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.prepare p:first-child {
+    padding-left: 0;
+}
+
+.prepare p:nth-child(even) {
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.adc2{
+    margin-right: 2rem;
+}
+
+.addcard2 {
+    margin: 2rem 0;
+    width: 100%;
+    flex: 0 0 55%;
+    padding: 2.5rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.addcard2 .addhead {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    margin-top: 0;
+}
+
+.choose-quantity {
+    margin-top: 0;
+}
+
+.choose-quantity .d-flex {
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.choose-quantity .d-flex label{
+    font-weight: bold;
+}
+.choose-quantity .d-flex span{
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.radio-label-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex-grow: 1;
+}
+
+.radio-label-group label {
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.radio-label-group .price-span {
+    font-weight: normal;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.choose-quantity input[type="radio"] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ffc107;
+    border-radius: 50%;
+    position: relative;
+    cursor: pointer;
+    outline: none;
+    flex-shrink: 0;
+}
+
+.choose-quantity input[type="radio"]:checked::before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background-color: #ffc107;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.scrollable-section {
+    overflow-y: auto;
+    flex-grow: 1;
+    margin-top: 1.5rem;
+}
+
+.freeacco {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 1rem;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.freeimg {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.freeimg .d-flex{
+    gap: 1rem;
+}
+
+.freeimg:last-child {
+    margin-bottom: 0;
+}
+
+.accomp-info {
+    display: flex;
+    align-items: center;
+}
+
+.acc-imgs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.raitaimg {
+    height: 4rem;
+    width: 4rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.freetext {
+    font-size: 0.9rem;
+    margin-top: 0;
+    white-space: nowrap;
+}
+
+.accomp-radio-group {
+    display: flex;
+    align-items: center;
+}
+
+.accomp-radio-group .price-span {
+    font-weight: bold;
+    font-size: 1rem;
+    color: white;
+    margin-right: 10px;
+}
+
+.freeimg input[type="radio"] {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ffc107;
+    border-radius: 50%;
+    position: relative;
+    cursor: pointer;
+    outline: none;
+    flex-shrink: 0;
+}
+
+.freeimg input[type="radio"]:checked::before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background-color: #ffc107;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.addrate {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.addrate .d-flex {
+    gap: 4px;
+}
+
+.adov{
+    margin: 2rem;
+    background-color: white;
+    width: 7rem;
+    border-radius: 10px;
+}
+
+.addrate .btn {
+    width: 35px;
+    height: 35px;
+    font-weight: bold;
+    color: #333;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.addinput {
+    border: none;
+    width: 40px;
+    text-align: center;
+    padding: 5px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: black;
+    background-color: white;
+    height: 35px;
+}
+
+.addorder {
+    border: none;
+    background-color: #ffc107;
+    padding: 10px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.close-modal-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+    z-index: 10;
+    opacity: 0.8;
+}
+
+.close-modal-btn:hover {
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+    .addcard {
+        flex-direction: column;
+        width: 95%;
+        max-width: none;
+        height: 95vh;
+        overflow-y: auto;
+    }
+    .addcard1 {
+        flex: 0 0 auto;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding-bottom: 1.5rem;
+        align-items: center;
+        text-align: center;
+    }
+    .modal-product-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .addhead {
+        margin-right: 0;
+    }
+    .product-price {
+        margin-left: 0;
+    }
+    .prepare {
+        justify-content: center;
+        flex-wrap: wrap;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+    .prepare p {
+        flex: 1 1 auto;
+        text-align: center;
+        padding: 0 5px;
+    }
+    .prepare p:nth-child(even) {
+        border-left: none;
+        border-right: none;
+    }
+    .addcard2 {
+        flex: 0 0 auto;
+        padding: 1.5rem;
+    }
+    .addrate {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .addorder {
+        width: 100%;
+    }
+}

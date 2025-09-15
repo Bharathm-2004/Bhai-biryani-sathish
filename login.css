@@ -1,0 +1,50 @@
+
+.login-main{
+    background-color: #8B0000;
+    height: auto;
+    width: 100vw;
+    color: white;
+    padding: 2rem;
+}
+
+/* container */
+.lo-main{
+    display: grid;
+    place-items: center;
+}
+.cont{
+    width: 33rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 2rem;
+    margin-top: 3rem;
+    background-color: white;
+    color: black;
+    padding: 2rem;
+    position: relative;
+}
+.cont label{
+    font-size: 13px;
+}
+.cont input{
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+.cont button{
+    width: 100%;
+    padding: 0.3rem;
+    border: none;
+}
+#btn{
+    background-color: white;
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+    font-weight: bolder;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
